@@ -46,6 +46,7 @@ After writing the lab, update the table in the root `README.md`.
 
 ## Key conventions
 
+- **Do not use emojis** anywhere in lab content — not in headings, section titles, tips, bullet points, or any other text
 - Each lab must be **self-contained** — a participant completes it without reading other labs (only explicit prereqs are allowed)
 - Keyboard shortcuts always show both platforms: `Ctrl+X` / `Cmd+X` (Windows+Linux / macOS)
 - OS-specific instructions use emoji headers: `#### 🪟 Windows`, `#### 🍎 macOS`, `#### 🐧 Linux`
