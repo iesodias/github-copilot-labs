@@ -1,12 +1,12 @@
 # Lab XX — Título do Lab
 
-## 🎯 Objetivo
+## Objetivo
 
 > Descreva em 1-2 frases o que o participante vai aprender ou praticar neste lab.
 
 ---
 
-## ✅ Pré-requisitos
+## Pre-requisitos
 
 - [ ] GitHub Copilot ativo na sua conta GitHub
 - [ ] VS Code instalado (versão X.X ou superior)
@@ -15,7 +15,7 @@
 
 ---
 
-## 🛠️ Passo a passo
+## Passo a passo
 
 ### Passo 1 — Título do passo
 
@@ -25,7 +25,7 @@ Descrição do que o participante deve fazer.
 # Exemplo de comando ou código
 ```
 
-> 💡 **Dica:** Inclua dicas contextuais próximas ao passo relevante.
+> **Dica:** Inclua dicas contextuais próximas ao passo relevante.
 
 ### Passo 2 — Título do passo
 
@@ -33,20 +33,20 @@ _(continue conforme necessário)_
 
 ---
 
-## 💡 Dicas gerais
+## Dicas
 
 - Dica 1
 - Dica 2
 
 ---
 
-## ✔️ Resultado esperado
+## Resultado esperado
 
 Descreva o que o participante deve ver/ter ao final do lab.
 
 ---
 
-## 🔗 Recursos
+## Recursos
 
 - [Documentação oficial do GitHub Copilot](https://docs.github.com/copilot)
 - _(adicione outros links relevantes)_

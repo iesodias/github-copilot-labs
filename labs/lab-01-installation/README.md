@@ -1,12 +1,12 @@
 # Lab 01 — Instalação do VS Code e da Extensão GitHub Copilot
 
-## 🎯 Objetivo
+## Objetivo
 
 Instalar o Visual Studio Code e a extensão GitHub Copilot no seu sistema operacional, autenticar com sua conta GitHub e confirmar que o ambiente está pronto para os próximos labs.
 
 ---
 
-## ✅ Pré-requisitos
+## Pre-requisitos
 
 - [ ] Conta no [GitHub](https://github.com/signup) (gratuita — o plano Copilot Free já está incluído)
 - [ ] Acesso à internet
@@ -14,7 +14,7 @@ Instalar o Visual Studio Code e a extensão GitHub Copilot no seu sistema operac
 
 ---
 
-## 🛠️ Passo a passo
+## Passo a passo
 
 ### Passo 1 — Instale o Visual Studio Code
 
@@ -22,31 +22,31 @@ Escolha o instalador para o seu sistema operacional:
 
 ---
 
-#### 🪟 Windows
+#### Windows
 
 1. Acesse [code.visualstudio.com](https://code.visualstudio.com/)
 2. Clique em **Download for Windows** — o instalador `.exe` será baixado
 3. Execute o instalador e siga as etapas:
    - Aceite o contrato de licença
-   - ✅ Marque **"Add to PATH"** (importante para usar `code` no terminal)
-   - ✅ Marque **"Add 'Open with Code' action to Windows Explorer"** (opcional, mas útil)
+   - Marque **"Add to PATH"** (importante para usar `code` no terminal)
+   - Marque **"Add 'Open with Code' action to Windows Explorer"** (opcional, mas útil)
 4. Clique em **Finish** e abra o VS Code
 
-> 💡 Alternativa via **winget** (terminal):
+> Alternativa via **winget** (terminal):
 > ```powershell
 > winget install Microsoft.VisualStudioCode
 > ```
 
 ---
 
-#### 🍎 macOS
+#### macOS
 
 1. Acesse [code.visualstudio.com](https://code.visualstudio.com/)
 2. Clique em **Download for Mac** — o arquivo `.zip` será baixado
 3. Descompacte o arquivo e arraste o **Visual Studio Code.app** para a pasta **Aplicativos**
 4. Abra o VS Code pela pasta Aplicativos ou pelo Spotlight (`Cmd+Space` → "Visual Studio Code")
 
-> 💡 Alternativa via **Homebrew** (terminal):
+> Alternativa via **Homebrew** (terminal):
 > ```bash
 > brew install --cask visual-studio-code
 > ```
@@ -66,7 +66,7 @@ code .
 
 ---
 
-#### 🐧 Linux
+#### Linux
 
 **Ubuntu / Debian (.deb):**
 
@@ -116,7 +116,7 @@ Com o VS Code aberto:
 2. Passe o mouse sobre ele e clique em **Use AI Features with Copilot for Free...**
 3. Selecione **Sign in with GitHub**
 4. Uma aba do navegador será aberta — faça login na sua conta e clique em **Authorize Visual Studio Code**
-5. Retorne ao VS Code — o ícone do Copilot ficará ativo ✅
+5. Retorne ao VS Code — o icone do Copilot ficará ativo.
 
 > Se a janela do navegador não abrir automaticamente, copie o código exibido no VS Code e acesse [github.com/login/device](https://github.com/login/device) manualmente.
 
@@ -159,15 +159,15 @@ Verifique se o VS Code e a extensão estão corretamente instalados:
 
 ---
 
-## 💡 Dicas
+## Dicas
 
-- **Ícone do Copilot na Status Bar:** indica o estado — ativo ✅, carregando ⏳ ou com erro ❌. Clique nele para acessar configurações rápidas
+- **Icone do Copilot na Status Bar:** indica o estado — ativo, carregando ou com erro. Clique nele para acessar configurações rápidas
 - **Troca de conta:** acesse o menu **Accounts** na barra lateral esquerda (ícone de pessoa) para trocar de conta GitHub conectada ao Copilot
 - **Desabilitar temporariamente:** clique no ícone do Copilot → *Disable Completions* para pausar as sugestões sem desinstalar
 
 ---
 
-## ✔️ Resultado esperado
+## Resultado esperado
 
 Ao final deste lab você deve ter:
 - VS Code instalado e funcionando no seu sistema operacional
@@ -177,7 +177,7 @@ Ao final deste lab você deve ter:
 
 ---
 
-## 🔗 Recursos
+## Recursos
 
 - [Download do VS Code](https://code.visualstudio.com/)
 - [Set up GitHub Copilot in VS Code](https://code.visualstudio.com/docs/copilot/setup)

@@ -27,12 +27,12 @@ Labs are numbered sequentially (`lab-01`, `lab-02`, …). The slug describes the
 
 Every lab README must follow this exact section order:
 
-1. `## 🎯 Objetivo` — 1–2 sentence goal
-2. `## ✅ Pré-requisitos` — checklist items with `- [ ]`
-3. `## 🛠️ Passo a passo` — numbered steps with `### Passo N — Title` headings
-4. `## 💡 Dicas` — inline tips (also use `> 💡 **Dica:**` callouts inside steps)
-5. `## ✔️ Resultado esperado` — bullet list of what the participant should have/see
-6. `## 🔗 Recursos` — links to official docs only
+1. `## Objetivo` — 1–2 sentence goal
+2. `## Pre-requisitos` — checklist items with `- [ ]`
+3. `## Passo a passo` — numbered steps with `### Passo N — Title` headings
+4. `## Dicas` — inline tips (also use `> **Dica:**` callouts inside steps)
+5. `## Resultado esperado` — bullet list of what the participant should have/see
+6. `## Recursos` — links to official docs only
 
 Do not add sections outside this structure.
 
@@ -49,7 +49,7 @@ After writing the lab, update the table in the root `README.md`.
 - **Do not use emojis** anywhere in lab content — not in headings, section titles, tips, bullet points, or any other text
 - Each lab must be **self-contained** — a participant completes it without reading other labs (only explicit prereqs are allowed)
 - Keyboard shortcuts always show both platforms: `Ctrl+X` / `Cmd+X` (Windows+Linux / macOS)
-- OS-specific instructions use emoji headers: `#### 🪟 Windows`, `#### 🍎 macOS`, `#### 🐧 Linux`
+- OS-specific instructions use plain text headers: `#### Windows`, `#### macOS`, `#### Linux`
 - Verification steps use `code --list-extensions | grep -i copilot` as the canonical check
 - Links point to official sources only: `docs.github.com`, `code.visualstudio.com`, `learn.microsoft.com`
 - No framework or language-specific starter code unless the lab explicitly requires it
