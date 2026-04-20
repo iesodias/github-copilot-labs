@@ -10,23 +10,21 @@ Série de laboratórios práticos para aprender a usar o **GitHub Copilot** do z
 
 | Lab | Tema | Descrição |
 |-----|------|-----------|
-| [Lab 01](./labs/lab-01-setup/README.md) | 🔧 Setup | Instalar e configurar o GitHub Copilot no VS Code |
-| [Lab 02](./labs/lab-02-first-suggestions/README.md) | 💡 Primeiras sugestões | Autocompletar, aceitar e recusar sugestões |
-| [Lab 03](./labs/lab-03-copilot-chat/README.md) | 💬 Copilot Chat | Fazer perguntas e pedir explicações em linguagem natural |
-| [Lab 04](./labs/lab-04-inline-chat/README.md) | ✏️ Inline Chat | Refatorar e gerar código diretamente no editor |
-| [Lab 05](./labs/lab-05-unit-tests/README.md) | 🧪 Testes unitários | Gerar testes automaticamente com o Copilot |
-| [Lab 06](./labs/lab-06-copilot-cli/README.md) | 🖥️ Copilot CLI | Usar o Copilot na linha de comando |
+| [Lab 01](./labs/lab-01-installation/README.md) | 🔧 Instalação | Instalar VS Code e a extensão GitHub Copilot (Windows, macOS e Linux) |
+| Lab 02 | 🤖 Copilot Chat | _em breve_ |
+| Lab 03 | ✏️ Inline Chat & Agentes | _em breve_ |
+| Lab 04 | 📋 Instructions | _em breve_ |
+| Lab 05 | 🧩 Skills | _em breve_ |
+| Lab 06 | 🖥️ Copilot CLI | _em breve_ |
 
 ---
 
 ## ✅ Pré-requisitos gerais
 
-- Conta no [GitHub](https://github.com) com acesso ao **GitHub Copilot** (individual, business ou trial)
+- Conta no [GitHub](https://github.com) (gratuita — o plano Copilot Free já está incluído)
 - [Visual Studio Code](https://code.visualstudio.com/) instalado
-- Extensão [GitHub Copilot](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot) instalada no VS Code
-- [GitHub CLI](https://cli.github.com/) instalado (necessário a partir do Lab 06)
-
-> Não tem acesso ao Copilot ainda? Veja como ativar o trial gratuito em [github.com/features/copilot](https://github.com/features/copilot).
+- Extensões [GitHub Copilot](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot) e [GitHub Copilot Chat](https://marketplace.visualstudio.com/items?itemName=GitHub.copilot-chat) instaladas no VS Code
+- [GitHub CLI](https://cli.github.com/) instalado (necessário a partir do lab de CLI)
 
 ---
 
