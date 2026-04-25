@@ -13,9 +13,10 @@ Série de laboratórios práticos para aprender a usar o **GitHub Copilot** do z
 | [Lab 01](./labs/lab-01-installation/README.md) | 🔧 Instalação | Instalar VS Code e a extensão GitHub Copilot (Windows, macOS e Linux) |
 | [Lab 02](./labs/lab-02-copilot-chat/README.md) | Copilot Chat | Usar o painel de chat, modos Ask/Plan/Agent, participantes, slash commands e variáveis de contexto |
 | [Lab 03](./labs/lab-03-instructions/README.md) | 📋 Instructions | Criar e configurar custom instructions para o Copilot seguir as convencoes do seu projeto automaticamente |
-| Lab 04 | ✏️ Inline Chat & Agentes | _em breve_ |
-| Lab 05 | 🧩 Skills | _em breve_ |
-| Lab 06 | 🖥️ Copilot CLI | _em breve_ |
+| [Lab 04](./labs/lab-04-instructions-files/README.md) | 📋 Instructions Files | Usar .instructions.md files para aplicar regras específicas a diferentes tipos de arquivo (Python, Frontend, Backend, Testes) |
+| [Lab 05](./labs/lab-05-agents/README.md) | 🤖 Agentes | Criar agentes especializados para pesquisar, planejar e implementar tarefas complexas automaticamente |
+| Lab 06 | 🧩 Skills | _em breve_ |
+| Lab 07 | 🖥️ Copilot CLI | _em breve_ |
 
 ---
 
