@@ -4,6 +4,8 @@
 
 Aprender a criar e configurar instruções personalizadas para o GitHub Copilot, fazendo com que ele siga as convenções do seu projeto automaticamente em todas as interações, sem precisar repetir contexto a cada prompt.
 
+.github/instructions/python.instructions.md
+
 ---
 
 ## Pre-requisitos
@@ -47,11 +49,14 @@ Neste lab voce vai criar os dois tipos.
 
 2. Dentro da pasta `.github`, crie o arquivo `copilot-instructions.md`
 
-3. Adicione as instrucoes no arquivo. A pasta `starter/` deste lab contem um exemplo completo — veja o arquivo `starter/.github/copilot-instructions.md`
-
-Um exemplo minimo para comecar:
+3. Estruture o arquivo com YAML frontmatter obrigatorio e instrucoes organizadas:
 
 ```markdown
+---
+description: 'Convencoes de codificacao e padroes de projeto'
+applyTo: '**'
+---
+
 ## Linguagem
 
 - Sempre responda em portugues (pt-BR)
@@ -60,9 +65,17 @@ Um exemplo minimo para comecar:
 
 - Use async/await em vez de .then()/.catch()
 - Sempre inclua tratamento de erros em operacoes assincronas
+
+## Nomenclatura
+
+- Use camelCase para variaveis, funcoes e metodos
+- Use UPPER_SNAKE_CASE para constantes
+- Prefixe membros privados com underscore (_)
 ```
 
-> **Dica:** O Copilot le este arquivo automaticamente sempre que voce estiver trabalhando no projeto. Nao e necessario nenhuma configuracao adicional no VS Code.
+> **Dica:** O YAML frontmatter no inicio do arquivo (entre `---`) define o escopo e descricao. O Copilot le este arquivo automaticamente sem necessidade de configuracao adicional no VS Code.
+
+> **Dica:** Use o campo `applyTo` para aplicar instrucoes seletivas: `'**/*.ts'` para TypeScript, `'src/**'` para pasta especifica, ou `'**'` para todos os arquivos.
 
 ---
 
@@ -118,7 +131,35 @@ Observe que o Copilot deve:
 - Usar `async/await` automaticamente (se voce incluiu essa convencao)
 - Seguir as demais regras definidas no arquivo
 
-Compare o resultado com o que voce obteria sem as instrucoes para ver a diferenca.
+#### Resultado esperado com instrucoes
+
+```javascript
+// Bom: Segue async/await e trata erros
+async function fetchApiData(url) {
+  try {
+    const response = await fetch(url);
+    if (!response.ok) {
+      throw new Error(`Erro HTTP: ${response.status}`);
+    }
+    return await response.json();
+  } catch (error) {
+    console.error('Erro ao buscar dados da API:', error);
+    throw error;
+  }
+}
+```
+
+#### Resultado sem instrucoes
+
+```javascript
+// Sem instrucoes: Pode usar .then()/.catch()
+function fetchApiData(url) {
+  return fetch(url)
+    .then(response => response.json());
+}
+```
+
+Compare o resultado com o que voce obteria sem as instrucoes para ver a diferenca concreta.
 
 ---
 
@@ -136,14 +177,48 @@ Use-o como base e adapte para o seu projeto real, removendo o que nao se aplica 
 
 ---
 
+### Passo 7 — Estruture instrucoes avancadas (opcional)
+
+Para projetos maiores, considere criar multiplos arquivos de instrucoes com escopo seletivo:
+
+```markdown
+# .github/typescript.instructions.md
+---
+description: 'Convencoes TypeScript do projeto'
+applyTo: '**/*.ts, **/*.tsx'
+---
+
+## Type Safety
+- Sempre use tipos explícitos em funcoes publicas
+- Evite `any` — use `unknown` quando necessario
+
+# .github/tests.instructions.md
+---
+description: 'Convencoes para testes'
+applyTo: '**/*.test.ts, **/*.spec.ts'
+---
+
+## Testes
+- Nomeie testes descritivamente com `should` ou `should not`
+- Use antes e depois para configuracao e limpeza
+```
+
+Isso permite que o Copilot aplique regras diferentes baseado no tipo de arquivo, mantendo as instrucoes organizadas e faceis de manter.
+
+---
+
 ## Dicas
 
-- Seja especifico nas instrucoes: "use camelCase em variaveis JavaScript" funciona melhor do que "siga as boas praticas"
-- Organize as instrucoes em secoes com cabecalhos Markdown (`##`) para facilitar a leitura
-- Instrucoes de repositorio tem prioridade sobre instrucoes de usuario quando ha conflito
-- O arquivo `.github/copilot-instructions.md` deve ser commitado no repositorio para que toda a equipe se beneficie
-- Instrucoes muito longas ou contraditórias podem ser ignoradas parcialmente — mantenha o arquivo focado e objetivo
-- Use o modo **Ask** do chat para testar se o Copilot esta seguindo suas instrucoes antes de depender delas no dia a dia
+- **Seja especifico:** "use camelCase em variaveis JavaScript" funciona melhor do que "siga as boas praticas"
+- **Organize em secoes:** Use cabecalhos Markdown (`##`) para facilitar leitura e manutencao
+- **Foque no nao obvio:** Inclua regras que linters padrao nao cobrem (ex: padroes de tratamento de erro especificos do projeto)
+- **Inclua o raciocinio:** Explicar *por que* uma regra existe ajuda o Copilot a fazer melhor em casos extremos
+- **Use exemplos:** Mostre Good Example vs Bad Example para deixar clara a intencao
+- **Prioridade:** Instrucoes de repositorio (.github/copilot-instructions.md) tem prioridade sobre instrucoes de usuario
+- **Mantenha enxuto:** Instrucoes muito longas ou contraditórias podem ser ignoradas parcialmente — sejam focadas e objetivas
+- **Commit no repositorio:** O arquivo `.github/copilot-instructions.md` deve ser commitado para que toda a equipe se beneficie
+- **Separe por escopo:** Crie multiplos arquivos de instrucoes com diferentes padroes `applyTo` (ex: um para TypeScript, outro para testes)
+- **Teste na pratica:** Use o modo **Ask** do chat para verificar se o Copilot esta seguindo suas instrucoes antes de depender delas
 
 ---
 

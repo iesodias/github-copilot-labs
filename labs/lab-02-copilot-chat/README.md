@@ -135,7 +135,7 @@ como posso melhorar a função que está em #selection?
 ```
 
 ```
-@github #web qual é a versão LTS atual do Node.js?
+#web qual é a versão LTS atual do Node.js?
 ```
 
 ---
