@@ -1,0 +1,207 @@
+/* BEM (Block Element Modifier) - Exemplo Completo de Metodologia */
+
+/* ===================================================================
+   BLOCO: card
+   Componente independente que encapsula um cartão
+=================================================================== */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+  overflow: hidden;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+  max-width: 400px;
+}
+
+/* Elemento: header do card */
+.card__header {
+  padding: 16px 20px;
+  border-bottom: 1px solid #e0e0e0;
+  background-color: #f5f5f5;
+}
+
+/* Elemento: título dentro do header */
+.card__title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Elemento: corpo do card */
+.card__body {
+  padding: 20px;
+  flex-grow: 1;
+}
+
+/* Elemento: texto do corpo */
+.card__text {
+  margin: 0 0 12px 0;
+  font-size: 14px;
+  color: #666;
+  line-height: 1.6;
+}
+
+/* Elemento: último parágrafo (sem margin bottom) */
+.card__text:last-child {
+  margin-bottom: 0;
+}
+
+/* Elemento: footer com ações */
+.card__footer {
+  padding: 16px 20px;
+  border-top: 1px solid #e0e0e0;
+  background-color: #fafafa;
+  display: flex;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+/* Elemento: botão dentro do footer */
+.card__button {
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  background-color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.card__button:hover {
+  background-color: #f0f0f0;
+}
+
+/* ===================================================================
+   MODIFICADOR: card--primary
+   Variação primária com destaque visual
+=================================================================== */
+
+.card--primary {
+  border-left: 4px solid #0066cc;
+}
+
+.card--primary .card__header {
+  background-color: #0066cc;
+}
+
+.card--primary .card__title {
+  color: #ffffff;
+}
+
+/* ===================================================================
+   MODIFICADOR: card--success
+   Variação para estado de sucesso
+=================================================================== */
+
+.card--success {
+  border-left: 4px solid #28a745;
+}
+
+.card--success .card__header {
+  background-color: #28a745;
+}
+
+.card--success .card__title {
+  color: #ffffff;
+}
+
+/* ===================================================================
+   MODIFICADOR: card--error
+   Variação para estado de erro
+=================================================================== */
+
+.card--error {
+  border-left: 4px solid #dc3545;
+}
+
+.card--error .card__header {
+  background-color: #dc3545;
+}
+
+.card--error .card__title {
+  color: #ffffff;
+}
+
+/* ===================================================================
+   MODIFICADOR: card--interactive
+   Variação com interatividade (hover effect)
+=================================================================== */
+
+.card--interactive {
+  cursor: pointer;
+}
+
+.card--interactive:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+/* ===================================================================
+   MODIFICADOR: card--compact
+   Variação compacta com menos padding
+=================================================================== */
+
+.card--compact .card__header {
+  padding: 12px 16px;
+}
+
+.card--compact .card__body {
+  padding: 16px;
+}
+
+.card--compact .card__footer {
+  padding: 12px 16px;
+}
+
+/* ===================================================================
+   MODIFICADOR: card--disabled
+   Variação desabilitada
+=================================================================== */
+
+.card--disabled {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* ===================================================================
+   RESPONSIVIDADE
+   Ajustes para diferentes tamanhos de tela
+=================================================================== */
+
+@media (max-width: 480px) {
+  .card {
+    max-width: 100%;
+  }
+
+  .card__header {
+    padding: 12px 16px;
+  }
+
+  .card__body {
+    padding: 16px;
+  }
+
+  .card__footer {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .card__button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* ===================================================================
+   ESTADO DE FOCO (Acessibilidade)
+   Importante para navegação por teclado
+=================================================================== */
+
+.card--interactive:focus-within {
+  outline: 2px solid #0066cc;
+  outline-offset: 2px;
+}

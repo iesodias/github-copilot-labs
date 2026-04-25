@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exemplo de Tailwind CSS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 dark:bg-gray-900">
+  <div class="container mx-auto py-8 px-4">
+    <!-- Cabeçalho principal -->
+    <header class="mb-12">
+      <h1 class="text-4xl font-bold text-gray-900 dark:text-white mb-2">
+        Exemplo de Tailwind CSS
+      </h1>
+      <p class="text-gray-600 dark:text-gray-400">
+        Demonstração de utilitários, responsividade e dark mode
+      </p>
+    </header>
+
+    <!-- Grade de cartões responsiva -->
+    <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+      <!-- Cartão 1: Padrão -->
+      <article class="bg-white dark:bg-gray-800 rounded-lg shadow-md hover:shadow-lg transition-shadow duration-300 overflow-hidden">
+        <div class="h-32 bg-gradient-to-r from-blue-400 to-blue-600"></div>
+        <div class="p-6">
+          <h2 class="text-xl font-semibold text-gray-900 dark:text-white mb-2">
+            Cartão Padrão
+          </h2>
+          <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">
+            Este é um cartão padrão com estilo Tailwind. Observe como o dark mode funciona automaticamente.
+          </p>
+          <button class="w-full py-2 px-4 bg-blue-600 hover:bg-blue-700 text-white rounded-md transition-colors duration-200 font-medium">
+            Saiba mais
+          </button>
+        </div>
+      </article>
+
+      <!-- Cartão 2: Success -->
+      <article class="bg-white dark:bg-gray-800 rounded-lg shadow-md border-l-4 border-green-500 overflow-hidden">
+        <div class="h-32 bg-gradient-to-r from-green-400 to-green-600"></div>
+        <div class="p-6">
+          <h2 class="text-xl font-semibold text-green-600 dark:text-green-400 mb-2">
+            Sucesso
+          </h2>
+          <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">
+            Borda de ênfase com cor verde indica status positivo.
+          </p>
+          <div class="flex items-center text-green-600 dark:text-green-400 text-sm font-medium">
+            <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+            </svg>
+            Operação concluída
+          </div>
+        </div>
+      </article>
+
+      <!-- Cartão 3: Alerta -->
+      <article class="bg-white dark:bg-gray-800 rounded-lg shadow-md border-l-4 border-yellow-500 overflow-hidden">
+        <div class="h-32 bg-gradient-to-r from-yellow-400 to-yellow-600"></div>
+        <div class="p-6">
+          <h2 class="text-xl font-semibold text-yellow-600 dark:text-yellow-400 mb-2">
+            Atenção
+          </h2>
+          <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">
+            Avisos e informações importantes aparecem com borda amarela.
+          </p>
+          <div class="flex items-center text-yellow-600 dark:text-yellow-400 text-sm font-medium">
+            <svg class="w-4 h-4 mr-2" fill="currentColor" viewBox="0 0 20 20">
+              <path fill-rule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clip-rule="evenodd"/>
+            </svg>
+            Revise os dados
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- Seção de componentes responsivos -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-6">
+        Responsive Design
+      </h2>
+
+      <div class="bg-white dark:bg-gray-800 rounded-lg shadow-md p-6 md:p-8 lg:p-10">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+          <!-- Item responsivo 1 -->
+          <div class="bg-blue-100 dark:bg-blue-900 p-4 rounded text-center">
+            <p class="text-xs sm:text-sm md:text-base lg:text-lg font-semibold text-blue-900 dark:text-blue-100">
+              Mobile
+            </p>
+            <p class="text-xs text-blue-700 dark:text-blue-300 mt-2">
+              col-1
+            </p>
+          </div>
+
+          <!-- Item responsivo 2 -->
+          <div class="bg-purple-100 dark:bg-purple-900 p-4 rounded text-center">
+            <p class="text-xs sm:text-sm md:text-base lg:text-lg font-semibold text-purple-900 dark:text-purple-100">
+              Small
+            </p>
+            <p class="text-xs text-purple-700 dark:text-purple-300 mt-2">
+              col-2
+            </p>
+          </div>
+
+          <!-- Item responsivo 3 -->
+          <div class="bg-pink-100 dark:bg-pink-900 p-4 rounded text-center">
+            <p class="text-xs sm:text-sm md:text-base lg:text-lg font-semibold text-pink-900 dark:text-pink-100">
+              Medium
+            </p>
+            <p class="text-xs text-pink-700 dark:text-pink-300 mt-2">
+              col-3
+            </p>
+          </div>
+
+          <!-- Item responsivo 4 -->
+          <div class="bg-indigo-100 dark:bg-indigo-900 p-4 rounded text-center">
+            <p class="text-xs sm:text-sm md:text-base lg:text-lg font-semibold text-indigo-900 dark:text-indigo-100">
+              Large
+            </p>
+            <p class="text-xs text-indigo-700 dark:text-indigo-300 mt-2">
+              col-4
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <p class="text-xs text-gray-600 dark:text-gray-400 mt-4">
+        Redimensione a janela para ver a grade mudar entre 1, 2, 3 e 4 colunas
+      </p>
+    </section>
+
+    <!-- Seção de formulário -->
+    <section class="mb-12">
+      <h2 class="text-2xl font-bold text-gray-900 dark:text-white mb-6">
+        Formulário Exemplo
+      </h2>
+
+      <form class="bg-white dark:bg-gray-800 rounded-lg shadow-md p-6 md:p-8 max-w-md">
+        <!-- Campo de entrada -->
+        <div class="mb-6">
+          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+            Nome completo
+          </label>
+          <input
+            type="text"
+            class="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all"
+            placeholder="Digite seu nome"
+          />
+        </div>
+
+        <!-- Campo de email -->
+        <div class="mb-6">
+          <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">
+            Email
+          </label>
+          <input
+            type="email"
+            class="w-full px-4 py-2 border border-gray-300 dark:border-gray-600 rounded-lg bg-white dark:bg-gray-700 text-gray-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-500 transition-all"
+            placeholder="seu@email.com"
+          />
+        </div>
+
+        <!-- Botões de ação -->
+        <div class="flex gap-4">
+          <button type="submit" class="flex-1 py-2 px-4 bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-medium transition-colors duration-200">
+            Enviar
+          </button>
+          <button type="reset" class="flex-1 py-2 px-4 border border-gray-300 dark:border-gray-600 text-gray-700 dark:text-gray-300 hover:bg-gray-50 dark:hover:bg-gray-700 rounded-lg font-medium transition-colors duration-200">
+            Limpar
+          </button>
+        </div>
+      </form>
+    </section>
+  </div>
+</body>
+</html>
